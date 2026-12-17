@@ -165,7 +165,7 @@
     "nock": "^14.0.15",
     "open-editor": "^5.1.0",
     "qlobber": "^8.0.1",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "sinon": "^21.1.2",
     "snake-case": "^3.0.3",
     "typescript": "^5.9.2",
