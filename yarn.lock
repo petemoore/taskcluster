@@ -5753,12 +5753,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cron-parser@npm:5.6.0":
-  version: 5.6.0
-  resolution: "cron-parser@npm:5.6.0"
+"cron-parser@npm:5.10.1":
+  version: 5.10.1
+  resolution: "cron-parser@npm:5.10.1"
   dependencies:
     luxon: "npm:^3.7.2"
-  checksum: 10c0/51f08df1b9967133b3cf8c6a7873c27eeded80872d06342d6475cc8b45f14337f0fd6b0f6093087850b21348c7aff9ccff359ca6359b4adf1f1e396ff567a541
+  checksum: 10c0/e5150167be9a5dddeaf2a8b27a52d6d449f3f2c99222cab1e4773973eb935117a9218ea050438b869183f00a7af6cdb2638f601172da57ba828ed1b5bc5165a5
   languageName: node
   linkType: hard
 
@@ -12360,7 +12360,7 @@ __metadata:
     content-security-policy: "npm:^0.3.0"
     content-type: "npm:^1.0.4"
     cors: "npm:^2.8.6"
-    cron-parser: "npm:5.6.0"
+    cron-parser: "npm:5.10.1"
     cronstrue: "npm:^2.61.0"
     cross-env: "npm:^10.1.0"
     dataloader: "npm:^2.2.3"
